@@ -1,24 +1,24 @@
 {
-  "session": "Monsoon Session 2026",
-  "api_failures": [],
+  "session": "Winter Session 2026",
+  "api_failures": [
+    "LS session total",
+    "RS session total"
+  ],
   "fetched": {
-    "RS/MoRTH": 114,
-    "LS/MoRTH": 140,
-    "RS/Health": 179,
-    "LS/Health": 280,
-    "RS/Heavy": 24,
-    "LS/Heavy": 57,
-    "RS/Urban": 116,
-    "LS/Urban": 96,
-    "RS/Home": 80,
-    "LS/Home": 71
+    "RS/MoRTH": 0,
+    "LS/MoRTH": 0,
+    "RS/Health": 0,
+    "LS/Health": 0,
+    "RS/Heavy": 0,
+    "LS/Heavy": 0,
+    "RS/Urban": 0,
+    "LS/Urban": 0,
+    "RS/Home": 0,
+    "LS/Home": 0
   },
   "new_candidates": 0,
   "rollover_alert": null,
   "failing_streaks": {},
-  "session_totals": {
-    "ls_total": 4500,
-    "rs_total": 3325
-  },
+  "session_totals": {},
   "keyword_included": 0
 }
