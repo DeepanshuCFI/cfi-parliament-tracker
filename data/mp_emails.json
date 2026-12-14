@@ -115,7 +115,7 @@
     {
       "mpsno": 4571,
       "name": "Anto Antony",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Pathanamthitta",
       "emails": [
         "anto.antony@mpls.sansad.in"
@@ -368,7 +368,7 @@
     {
       "mpsno": 4561,
       "name": "E T Mohammed Basheer",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Malappuram",
       "emails": [
         "basheer.et@mpls.sansad.in"
@@ -395,7 +395,7 @@
     {
       "mpsno": 5124,
       "name": "Benny Behanan",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Chalakudy",
       "emails": [
         "benny.behanan@mpls.sansad.in"
@@ -1099,7 +1099,7 @@
     {
       "mpsno": 5125,
       "name": "Hibi Eden",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Ernakulam",
       "emails": [
         "hibi.eden@mpls.sansad.in"
@@ -1223,7 +1223,7 @@
     {
       "mpsno": 138,
       "name": "K. Francis George",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Kottayam",
       "emails": [
         "francis.george@mpls.sansad.in"
@@ -1260,7 +1260,7 @@
     {
       "mpsno": 5552,
       "name": "Suresh Gopi",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Thrissur",
       "emails": [
         "suresh.gopi@mpls.sansad.in"
@@ -1915,7 +1915,7 @@
     {
       "mpsno": 5126,
       "name": "Dean Kuriakose",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Idukki",
       "emails": [
         "dean.kuriakose@mpls.sansad.in"
@@ -2706,7 +2706,7 @@
     {
       "mpsno": 5698,
       "name": "Shafi Parambil",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Vadakara",
       "emails": [
         "shafi.parambil@mpls.sansad.in"
@@ -2952,7 +2952,7 @@
     {
       "mpsno": 5123,
       "name": "Adoor Prakash",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Attingal",
       "emails": [
         "advadoor.prakash@mpls.sansad.in"
@@ -3022,7 +3022,7 @@
     {
       "mpsno": 3754,
       "name": "N K Premachandran",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Kollam",
       "emails": [
         "nk.premachandran@mpls.sansad.in"
@@ -3086,7 +3086,7 @@
     {
       "mpsno": 5812,
       "name": "K Radhakrishnan",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Alathur",
       "emails": [
         "k.radhakrishnan64@mpls.sansad.in"
@@ -3095,7 +3095,7 @@
     {
       "mpsno": 4560,
       "name": "M K Raghavan",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Kozhikode",
       "emails": [
         "mk.raghavan@mpls.sansad.in"
@@ -3590,7 +3590,7 @@
     {
       "mpsno": 5532,
       "name": "M P Abdussamad Samadani",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Ponnani",
       "emails": [
         "samadani@mpls.sansad.in"
@@ -3826,7 +3826,9 @@
       "name": "Devasish Sharma",
       "state": "Assam",
       "const": "Nagaon",
-      "emails": []
+      "emails": [
+        "devasish.sharma@mpls.sansad.in"
+      ]
     },
     {
       "mpsno": 5066,
@@ -4243,7 +4245,7 @@
     {
       "mpsno": 5128,
       "name": "V K Sreekandan",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Palakkad",
       "emails": [
         "vk.sreekandan@mpls.sansad.in"
@@ -4297,7 +4299,7 @@
     {
       "mpsno": 4558,
       "name": "K Sudhakaran",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Kannur",
       "emails": [
         "ksudhakaran.mp@mpls.sansad.in"
@@ -4333,7 +4335,7 @@
     {
       "mpsno": 477,
       "name": "Kodikunnil Suresh",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Mavelikkara",
       "emails": [
         "kodikunnil.suresh@mpls.sansad.in"
@@ -4525,7 +4527,7 @@
     {
       "mpsno": 4569,
       "name": "Shashi Tharoor",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Thiruvananthapuram",
       "emails": []
     },
@@ -4604,7 +4606,7 @@
     {
       "mpsno": 5127,
       "name": "Rajmohan Unnithan",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Kasaragod",
       "emails": [
         "rajmohan.unnithan@mpls.sansad.in",
@@ -4623,7 +4625,7 @@
     {
       "mpsno": 5836,
       "name": "Priyanka Gandhi Vadra",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Wayanad",
       "emails": [
         "priyankag.vadra@mpls.sansad.in"
@@ -4741,7 +4743,7 @@
     {
       "mpsno": 4567,
       "name": "K C Venugopal",
-      "state": "Kerala",
+      "state": "Keralam",
       "const": "Alappuzha",
       "emails": [
         "kc.venugopal@mpls.sansad.in"
@@ -5010,6 +5012,14 @@
       ]
     },
     {
+      "mpsno": 2710,
+      "name": "Arya, Shri Dinesh Kumar",
+      "state": "Uttarakhand",
+      "emails": [
+        "dinesh.ukarya@mprs.sansad.in"
+      ]
+    },
+    {
       "mpsno": 2248,
       "name": "Athawale, Shri Ramdas Bandu",
       "state": "Maharashtra",
@@ -5071,14 +5081,6 @@
       "state": "Uttar Pradesh",
       "emails": [
         "mp.sbalwant@sansad.nic.in"
-      ]
-    },
-    {
-      "mpsno": 2493,
-      "name": "Bansal, Shri Naresh",
-      "state": "Uttarakhand",
-      "emails": [
-        "nareshbansal.mprs@sansad.nic.in"
       ]
     },
     {
@@ -5183,14 +5185,6 @@
       "state": "Haryana",
       "emails": [
         "karamvir.boudh@mprs.sansad.in"
-      ]
-    },
-    {
-      "mpsno": 2488,
-      "name": "Brij Lal, Shri",
-      "state": "Uttar Pradesh",
-      "emails": [
-        "brijlal.mprs@sansad.nic.in"
       ]
     },
     {
@@ -5362,14 +5356,6 @@
       ]
     },
     {
-      "mpsno": 2490,
-      "name": "Dwivedi, Smt. Seema",
-      "state": "Uttar Pradesh",
-      "emails": [
-        "seema.dwivedi@sansad.nic.in"
-      ]
-    },
-    {
       "mpsno": 2626,
       "name": "Gandhi, Smt. Sonia",
       "state": "Rajasthan",
@@ -5378,19 +5364,17 @@
       ]
     },
     {
+      "mpsno": 2717,
+      "name": "Gangwar, Smt. Shruti",
+      "state": "Uttar Pradesh",
+      "emails": []
+    },
+    {
       "mpsno": 2624,
       "name": "Garasiya, Shri Chunnilal",
       "state": "Rajasthan",
       "emails": [
         "cl.garasiya@sansad.nic.in"
-      ]
-    },
-    {
-      "mpsno": 2487,
-      "name": "Geeta alias Chandraprabha, Smt.",
-      "state": "Uttar Pradesh",
-      "emails": [
-        "geeta.shakya@sansad.nic.in"
       ]
     },
     {
@@ -5947,7 +5931,9 @@
       "mpsno": 2683,
       "name": "Nabin, Shri Nitin",
       "state": "Bihar",
-      "emails": []
+      "emails": [
+        "nitin.nabin@mprs.sansad.in"
+      ]
     },
     {
       "mpsno": 2204,
@@ -5988,6 +5974,12 @@
       "emails": [
         "rwngwra.mp@sansad.nic.in"
       ]
+    },
+    {
+      "mpsno": 2709,
+      "name": "Nathwani, Shri Dhanraj",
+      "state": "Uttar Pradesh",
+      "emails": []
     },
     {
       "mpsno": 2596,
@@ -6044,12 +6036,30 @@
       ]
     },
     {
+      "mpsno": 2708,
+      "name": "Ojha, Shri Radha Kant",
+      "state": "Uttar Pradesh",
+      "emails": []
+    },
+    {
       "mpsno": 2515,
       "name": "P, Shri Sandosh Kumar",
       "state": "Keralam",
       "emails": [
         "sandosh.mprs@sansad.nic.in"
       ]
+    },
+    {
+      "mpsno": 2714,
+      "name": "Pal, Shri Ram Prakash",
+      "state": "Uttar Pradesh",
+      "emails": []
+    },
+    {
+      "mpsno": 2711,
+      "name": "Panday, Shri Gopi Krishna",
+      "state": "Uttar Pradesh",
+      "emails": []
     },
     {
       "mpsno": 2081,
@@ -6236,14 +6246,6 @@
       ]
     },
     {
-      "mpsno": 2489,
-      "name": "Ramji, Shri",
-      "state": "Uttar Pradesh",
-      "emails": [
-        "ramji.mprs@sansad.nic.in"
-      ]
-    },
-    {
       "mpsno": 2655,
       "name": "Ramzan, Shri Chowdry Mohammad",
       "state": "Jammu & Kashmir",
@@ -6290,6 +6292,12 @@
       "emails": [
         "prof.constandine@mprs.sansad.in"
       ]
+    },
+    {
+      "mpsno": 2713,
+      "name": "Rawat, Smt. Priyanka Singh",
+      "state": "Uttar Pradesh",
+      "emails": []
     },
     {
       "mpsno": 236,
@@ -6476,14 +6484,6 @@
       ]
     },
     {
-      "mpsno": 2297,
-      "name": "Shekhar, Shri Neeraj",
-      "state": "Uttar Pradesh",
-      "emails": [
-        "neeraj.shekhar@sansad.nic.in"
-      ]
-    },
-    {
       "mpsno": 2269,
       "name": "Shri Harivansh",
       "state": "Nominated",
@@ -6540,14 +6540,6 @@
       ]
     },
     {
-      "mpsno": 2437,
-      "name": "Singh, Shri Arun",
-      "state": "Uttar Pradesh",
-      "emails": [
-        "arun.singhbjp@sansad.nic.in"
-      ]
-    },
-    {
       "mpsno": 2601,
       "name": "Singh, Shri Ashok",
       "state": "Madhya Pradesh",
@@ -6564,12 +6556,24 @@
       ]
     },
     {
+      "mpsno": 2712,
+      "name": "Singh, Shri Dharmpal",
+      "state": "Uttar Pradesh",
+      "emails": []
+    },
+    {
       "mpsno": 2520,
       "name": "Singh, Shri Harbhajan",
       "state": "Punjab",
       "emails": [
         "harbhajansingh.mprs@sansad.nic.in"
       ]
+    },
+    {
+      "mpsno": 2715,
+      "name": "Singh, Shri Ram Pratap",
+      "state": "Uttar Pradesh",
+      "emails": []
     },
     {
       "mpsno": 2614,
@@ -6673,6 +6677,14 @@
       "state": "Tamil Nadu",
       "emails": [
         "rajathi.salma@sansad.nic.in"
+      ]
+    },
+    {
+      "mpsno": 2716,
+      "name": "Sonkar, Shri Vidya Sagar",
+      "state": "Uttar Pradesh",
+      "emails": [
+        "vs.sonkar@mprs.sansad.in"
       ]
     },
     {
@@ -6828,27 +6840,11 @@
       ]
     },
     {
-      "mpsno": 2491,
-      "name": "Verma, Shri B.L.",
-      "state": "Uttar Pradesh",
-      "emails": [
-        "blverma.mp@sansad.nic.in"
-      ]
-    },
-    {
       "mpsno": 2665,
       "name": "Verma, Smt. Laxmi",
       "state": "Chhattisgarh",
       "emails": [
         "laxmi.verma66@mprs.sansad.nic.in"
-      ]
-    },
-    {
-      "mpsno": 2670,
-      "name": "Wadkute, Dr. Ramrao Sakharam",
-      "state": "Maharashtra",
-      "emails": [
-        "rs.wadkute@mprs.sansad.in"
       ]
     },
     {

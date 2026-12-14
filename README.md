@@ -21,6 +21,9 @@ curate.py          Claude Haiku reviews every new title against the approved inc
                    data/curation_state.json; over-cap or API failure -> keyword-only + needs_review.
 build_enrich.py    incremental update of the page's ENRICH blob: MP counts, state rollups,
                    never-asked hemicycle (an MP asking their FIRST question is logged as a story)
+apply_offices.py   flag ministers + presiding officers from data/office_holders.json (hand-kept from
+                   the Cabinet Secretariat list) and recount never-asked WITHOUT them. Must run
+                   after build_enrich.py; sanity_check.py fails the run if it was skipped.
 publish.py         name merges, meta (data_through), session block, public CSV export
 build_page.py      inject DATA + ENRICH + fonts/logo into site/template.html -> site/index.html
 sanity_check.py    publish gate: record count must never regress; no leftover placeholders
@@ -73,7 +76,7 @@ LS19 records through the LS18 enrichment.
   `python3 pipeline/full_rebuild.py` from repo root (env `RS_MAX_SESSION` bumps the RS
   ceiling; default 280). Output lands in `data/full_rebuild_output.json` for hand-merge.
 - **Local run of the daily chain:**
-  `cd pipeline && for s in delta_refresh curate build_enrich publish build_page sanity_check; do python3 $s.py || break; done`
+  `cd pipeline && for s in delta_refresh curate build_enrich apply_offices publish build_page sanity_check; do python3 $s.py || break; done`
   (run from repo root with `python3 pipeline/<step>.py` — paths are repo-relative)
 - **Deploy by hand:** `cd site && npx vercel deploy --prod`
 - **Regenerate the OG share image** (evergreen — no numbers/dates, edit copy in `site/assets/og-card-src.html` first if needed, fonts are embedded):

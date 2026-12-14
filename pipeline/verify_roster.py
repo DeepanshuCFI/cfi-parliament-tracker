@@ -31,6 +31,14 @@ Findings classes (grep-stable prefixes, consumed by verify-roster.yml):
              gap - e.g. Rukmini Mallik while sitting, 1 Aug 2026 - so it is
              reported for a human pass, not assumed departed)
   DRIFT      fresh sitting count vs ENRICH.sittingLS18/rsSitting vs directory size
+  OFFICE     the office-holder flags (data/office_holders.json, stamped by
+             apply_offices.py) disagree with the sources: a Rajya Sabha member
+             sansad marks currentMinister without a minister flag here, or the
+             reverse; an office_holders.json entry no longer in the directory;
+             or the Cabinet Secretariat list carries a newer "As on" date than
+             the file. The Lok Sabha API has no minister flag, so Lok Sabha
+             ministers are checked only through that date: when it moves,
+             re-read the list by hand and update the file.
 
 Repair notes for whoever picks up the issue:
   - rsDir may lack a KEY for a state that was previously all-vacant: use
@@ -47,6 +55,7 @@ Exit codes: 0 = directories match the rosters, 1 = findings, 2 = fetch failure
 (retryable - the workflow retries once).
 """
 import re
+import subprocess
 import sys
 
 from common import DATA, get, load_json, name_tokens, state_key
@@ -56,9 +65,12 @@ RS_API = 'https://sansad.in/api_rs/member/sitting-members?page={page}&size=500'
 
 UUID_RE = re.compile(r'fetch/([0-9a-f\-]{36})')
 
-CLASSES = ('missing', 'departed', 'unmatched', 'drift')
+CLASSES = ('missing', 'departed', 'unmatched', 'drift', 'office')
 LABEL = {'missing': 'MISSING', 'departed': 'DEPARTED',
-         'unmatched': 'UNMATCHED', 'drift': 'DRIFT'}
+         'unmatched': 'UNMATCHED', 'drift': 'DRIFT', 'office': 'OFFICE'}
+
+MINISTER_ROLES = {'pm', 'cab', 'mosic', 'mos'}
+CABSEC_URL = 'https://cabsec.gov.in/about-us/council-of-ministers'
 
 
 def die_fetch(msg):
@@ -149,7 +161,8 @@ def reconcile_rs(enrich):
                                 'state': (m.get('state') or '').strip() or 'Nominated',
                                 'party': (m.get('party') or '').strip(),
                                 'status': (m.get('status') or '').strip(),
-                                'term': (m.get('term') or '').strip()}
+                                'term': (m.get('term') or '').strip(),
+                                'minister': bool(m.get('currentMinister'))}
     sitting = [r for r in by_mpsno.values() if r['status'] == 'Sitting']
 
     out = {c: [] for c in CLASSES}
@@ -175,6 +188,16 @@ def reconcile_rs(enrich):
                 out['departed'].append(
                     f"{x.get('mp')} ({st}) - roster status now "
                     f"'{r['status']}' (roster name: {r['name']})")
+                continue
+            flagged = x.get('o') in MINISTER_ROLES
+            if r['minister'] and not flagged:
+                out['office'].append(
+                    f"{x.get('mp')} ({st}) mpsno={r['mpsno']} - sansad marks "
+                    'currentMinister, no minister flag here (add to office_holders.json)')
+            elif flagged and not r['minister']:
+                out['office'].append(
+                    f"{x.get('mp')} ({st}) mpsno={r['mpsno']} - flagged minister "
+                    'here, sansad no longer marks currentMinister')
     for r in sitting:
         if r['mpsno'] not in seen:
             out['missing'].append(
@@ -186,6 +209,47 @@ def reconcile_rs(enrich):
             f'fresh sitting={len(sitting)} vs ENRICH.rsSitting={declared} '
             f'vs rsDir entries={n_dir}')
     return out, len(sitting), n_dir
+
+
+def check_offices(enrich):
+    """Office-holder file vs the directories, and its date vs the source list.
+
+    Best effort on the Cabinet Secretariat page: it is not a sansad host and a
+    failed fetch there must not fail the audit, so it is reported as a note.
+    """
+    findings = []
+    offices = load_json(DATA / 'office_holders.json') or {}
+    in_ls = {(st, m.get('c')): m for st, v in (enrich.get('mpDir') or {}).items() for m in v}
+    for o in offices.get('ls', []):
+        m = in_ls.get((o.get('state'), o.get('cons')))
+        if not m or m.get('mp') != o.get('mp'):
+            findings.append(f"{o.get('mp')} ({o.get('cons')}, {o.get('state')}) is in "
+                            'office_holders.json but no longer holds that seat in mpDir')
+        elif m.get('o') != o.get('o'):
+            findings.append(f"{o.get('mp')} ({o.get('cons')}) - office not stamped in "
+                            'enrich.json (run pipeline/apply_offices.py)')
+    rs_ids = {int(mm.group(1)) for v in (enrich.get('rsDir') or {}).values() for m in v
+              for mm in [re.fullmatch(r'rs/P(\d+)\.jpg', str(m.get('img') or ''))] if mm}
+    for o in offices.get('rs', []):
+        if int(o.get('mpsno', 0)) not in rs_ids:
+            findings.append(f"{o.get('mp')} (mpsno {o.get('mpsno')}) is in "
+                            'office_holders.json but not in rsDir')
+    note = ''
+    try:
+        html = subprocess.run(['curl', '-sL', '--max-time', '40', '-A', 'Mozilla/5.0', CABSEC_URL],
+                              capture_output=True, timeout=50).stdout.decode('utf-8', 'replace')
+        m = re.search(r'As on\s*(\d{2})\.(\d{2})\.(\d{4})', html)
+        if not m:
+            note = 'Cabinet Secretariat page fetched but no "As on" date found - check by hand'
+        else:
+            live = f'{m.group(3)}-{m.group(2)}-{m.group(1)}'
+            if live != offices.get('as_on'):
+                findings.append(f'Cabinet Secretariat list is now "as on" {live}; '
+                                f"office_holders.json is as on {offices.get('as_on')} - "
+                                f're-read {CABSEC_URL} and update the file')
+    except Exception as exc:  # network trouble on a non-sansad host: note, not failure
+        note = f'Cabinet Secretariat page not reachable ({type(exc).__name__}) - council date not checked'
+    return findings, note
 
 
 def report(house, out, n_sitting, n_dir):
@@ -210,6 +274,14 @@ def main():
         total += report('LS', *reconcile_ls(enrich))
     if want_rs:
         total += report('RS', *reconcile_rs(enrich))
+    if want_ls and want_rs:
+        findings, note = check_offices(enrich)
+        print(f'Offices: findings={len(findings)}')
+        for line in findings:
+            print(f'   OFFICE [BOTH] {line}')
+        if note:
+            print(f'   NOTE: {note}')
+        total += len(findings)
 
     if total:
         print(f'verify_roster: FINDINGS - {total} item(s) need a human pass')

@@ -39,6 +39,9 @@ jobs:
       - name: Update enrichment (MP stats, never-asked, states)
         run: python3 pipeline/build_enrich.py
 
+      - name: Flag ministers and presiding officers, recount never-asked
+        run: python3 pipeline/apply_offices.py
+
       - name: Publish dataset + CSV
         run: python3 pipeline/publish.py
 

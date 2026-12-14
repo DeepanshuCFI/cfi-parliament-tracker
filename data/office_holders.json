@@ -1,0 +1,563 @@
+{
+ "_comment": "Sitting MPs who hold an office that does not ask questions: the Union Council of Ministers (ministers answer questions) and the presiding officers. pipeline/apply_offices.py stamps these onto enrich.json and leaves them out of the never-asked counts. Hand-maintained: update when the council changes, then set as_on and checked. Lok Sabha entries join on state + constituency, Rajya Sabha entries on the sansad member number.",
+ "council_source": "https://cabsec.gov.in/about-us/council-of-ministers",
+ "as_on": "2026-11-30",
+ "checked": "2026-12-14",
+ "presiding_note": "Speaker: Om Birla (18th Lok Sabha). Deputy Chairman: Harivansh, re-elected 17 Apr 2026. The Deputy Speaker post is vacant; the Rajya Sabha Chairman is the Vice-President, not a member.",
+ "ls": [
+  {
+   "state": "Uttar Pradesh",
+   "cons": "Varanasi",
+   "mp": "Narendra Modi",
+   "o": "pm",
+   "ot": "Prime Minister",
+   "listed_as": "Shri Narendra Modi"
+  },
+  {
+   "state": "Uttar Pradesh",
+   "cons": "Lucknow",
+   "mp": "Rajnath Singh",
+   "o": "cab",
+   "ot": "Cabinet Minister, Defence",
+   "listed_as": "Shri Raj Nath Singh"
+  },
+  {
+   "state": "Gujarat",
+   "cons": "Gandhinagar",
+   "mp": "Amit Shah",
+   "o": "cab",
+   "ot": "Cabinet Minister, Home Affairs + 1 more",
+   "listed_as": "Shri Amit Shah"
+  },
+  {
+   "state": "Maharashtra",
+   "cons": "Nagpur",
+   "mp": "Nitin Jairam Gadkari",
+   "o": "cab",
+   "ot": "Cabinet Minister, Road Transport and Highways",
+   "listed_as": "Shri Nitin Jairam Gadkari"
+  },
+  {
+   "state": "Madhya Pradesh",
+   "cons": "Vidisha",
+   "mp": "Shivraj Singh Chouhan",
+   "o": "cab",
+   "ot": "Cabinet Minister, Agriculture and Farmers Welfare + 1 more",
+   "listed_as": "Shri Shivraj Singh Chouhan"
+  },
+  {
+   "state": "Haryana",
+   "cons": "Karnal",
+   "mp": "Manohar Lal",
+   "o": "cab",
+   "ot": "Cabinet Minister, Housing and Urban Affairs + 1 more",
+   "listed_as": "Shri Manohar Lal"
+  },
+  {
+   "state": "Karnataka",
+   "cons": "Mandya",
+   "mp": "H D Kumaraswamy",
+   "o": "cab",
+   "ot": "Cabinet Minister, Heavy Industries + 1 more",
+   "listed_as": "Shri H. D. Kumaraswamy"
+  },
+  {
+   "state": "Maharashtra",
+   "cons": "Mumbai North",
+   "mp": "Piyush Vedprakash Goyal",
+   "o": "cab",
+   "ot": "Cabinet Minister, Commerce and Industry",
+   "listed_as": "Shri Piyush Goyal"
+  },
+  {
+   "state": "Bihar",
+   "cons": "Gaya",
+   "mp": "Jitan Ram Manjhi",
+   "o": "cab",
+   "ot": "Cabinet Minister, Micro, Small and Medium Enterprises",
+   "listed_as": "Shri Jitan Ram Manjhi"
+  },
+  {
+   "state": "Bihar",
+   "cons": "Munger",
+   "mp": "Rajiv Ranjan Singh",
+   "o": "cab",
+   "ot": "Cabinet Minister, Panchayati Raj + 1 more",
+   "listed_as": "Shri Rajiv Ranjan Singh alias Lalan Singh"
+  },
+  {
+   "state": "Assam",
+   "cons": "Dibrugarh",
+   "mp": "Sarbananda Sonowal",
+   "o": "cab",
+   "ot": "Cabinet Minister, Ports, Shipping and Waterways",
+   "listed_as": "Shri Sarbananda Sonowal"
+  },
+  {
+   "state": "Madhya Pradesh",
+   "cons": "Tikamgarh",
+   "mp": "Virendra Kumar",
+   "o": "cab",
+   "ot": "Cabinet Minister, Social Justice and Empowerment",
+   "listed_as": "Dr. Virendra Kumar"
+  },
+  {
+   "state": "Andhra Pradesh",
+   "cons": "Srikakulam",
+   "mp": "Kinjarapu Rammohan Naidu",
+   "o": "cab",
+   "ot": "Cabinet Minister, Civil Aviation",
+   "listed_as": "Shri Kinjarapu Rammohan Naidu"
+  },
+  {
+   "state": "Karnataka",
+   "cons": "Dharwad",
+   "mp": "Pralhad Joshi",
+   "o": "cab",
+   "ot": "Cabinet Minister, Consumer Affairs, Food and Public Distribution + 2 more",
+   "listed_as": "Shri Pralhad Joshi"
+  },
+  {
+   "state": "Odisha",
+   "cons": "Sundargarh",
+   "mp": "Jual Oram",
+   "o": "cab",
+   "ot": "Cabinet Minister, Tribal Affairs",
+   "listed_as": "Shri Jual Oram"
+  },
+  {
+   "state": "Bihar",
+   "cons": "Begusarai",
+   "mp": "Giriraj Singh",
+   "o": "cab",
+   "ot": "Cabinet Minister, Textiles",
+   "listed_as": "Shri Giriraj Singh"
+  },
+  {
+   "state": "Madhya Pradesh",
+   "cons": "Guna",
+   "mp": "Jyotiraditya M Scindia",
+   "o": "cab",
+   "ot": "Cabinet Minister, Communications + 1 more",
+   "listed_as": "Shri Jyotiraditya M. Scindia"
+  },
+  {
+   "state": "Rajasthan",
+   "cons": "Alwar",
+   "mp": "Bhupender Yadav",
+   "o": "cab",
+   "ot": "Cabinet Minister, Environment, Forest and Climate Change",
+   "listed_as": "Shri Bhupender Yadav"
+  },
+  {
+   "state": "Rajasthan",
+   "cons": "Jodhpur",
+   "mp": "Gajendra Singh Shekhawat",
+   "o": "cab",
+   "ot": "Cabinet Minister, Culture + 1 more",
+   "listed_as": "Shri Gajendra Singh Shekhawat"
+  },
+  {
+   "state": "Jharkhand",
+   "cons": "Kodarma",
+   "mp": "Annpurna Devi",
+   "o": "cab",
+   "ot": "Cabinet Minister, Women and Child Development",
+   "listed_as": "Smt. Annpurna Devi"
+  },
+  {
+   "state": "Arunachal Pradesh",
+   "cons": "Arunachal West",
+   "mp": "Kiren Rijiju",
+   "o": "cab",
+   "ot": "Cabinet Minister, Parliamentary Affairs + 1 more",
+   "listed_as": "Shri Kiren Rijiju"
+  },
+  {
+   "state": "Gujarat",
+   "cons": "Porbandar",
+   "mp": "Mansukh Mandaviya",
+   "o": "cab",
+   "ot": "Cabinet Minister, Labour and Employment + 1 more",
+   "listed_as": "Dr. Mansukh Mandaviya"
+  },
+  {
+   "state": "Telangana",
+   "cons": "Secunderabad",
+   "mp": "G Kishan Reddy",
+   "o": "cab",
+   "ot": "Cabinet Minister, Coal + 1 more",
+   "listed_as": "Shri G. Kishan Reddy"
+  },
+  {
+   "state": "Bihar",
+   "cons": "Hajipur",
+   "mp": "Chirag Paswan",
+   "o": "cab",
+   "ot": "Cabinet Minister, Food Processing Industries",
+   "listed_as": "Shri Chirag Paswan"
+  },
+  {
+   "state": "Gujarat",
+   "cons": "Navsari",
+   "mp": "Chandrakant Raghunath Patil",
+   "o": "cab",
+   "ot": "Cabinet Minister, Jal Shakti",
+   "listed_as": "Shri C R Patil"
+  },
+  {
+   "state": "Haryana",
+   "cons": "Gurgaon",
+   "mp": "Rao Inderjit Singh",
+   "o": "mosic",
+   "ot": "Minister of State (Independent Charge), Statistics and Programme Implementation + 2 more",
+   "listed_as": "Rao Inderjit Singh"
+  },
+  {
+   "state": "Jammu And Kashmir",
+   "cons": "Udhampur",
+   "mp": "Jitendra Singh",
+   "o": "mosic",
+   "ot": "Minister of State (Independent Charge), Science and Technology + 5 more",
+   "listed_as": "Dr. Jitendra Singh"
+  },
+  {
+   "state": "Rajasthan",
+   "cons": "Bikaner",
+   "mp": "Arjun Ram Meghwal",
+   "o": "mosic",
+   "ot": "Minister of State (Independent Charge), Law and Justice + 1 more",
+   "listed_as": "Shri Arjun Ram Meghwal"
+  },
+  {
+   "state": "Maharashtra",
+   "cons": "Buldhana",
+   "mp": "Prataprao Ganpatrao Jadhav",
+   "o": "mosic",
+   "ot": "Minister of State (Independent Charge), Ayush + 1 more",
+   "listed_as": "Shri Prataprao Jadhav"
+  },
+  {
+   "state": "Uttar Pradesh",
+   "cons": "Pilibhit",
+   "mp": "Jitin Prasada",
+   "o": "mos",
+   "ot": "Minister of State, Commerce and Industry + 1 more",
+   "listed_as": "Shri Jitin Prasada"
+  },
+  {
+   "state": "Goa",
+   "cons": "North Goa",
+   "mp": "Shripad Yesso Naik",
+   "o": "mos",
+   "ot": "Minister of State, Power + 1 more",
+   "listed_as": "Shri Shripad Yesso Naik"
+  },
+  {
+   "state": "Uttar Pradesh",
+   "cons": "Maharajganj",
+   "mp": "Pankaj Choudhary",
+   "o": "mos",
+   "ot": "Minister of State, Finance",
+   "listed_as": "Shri Pankaj Chaudhary"
+  },
+  {
+   "state": "Haryana",
+   "cons": "Faridabad",
+   "mp": "Krishan Pal Gurjar",
+   "o": "mos",
+   "ot": "Minister of State, Cooperation",
+   "listed_as": "Shri Krishan Pal"
+  },
+  {
+   "state": "Bihar",
+   "cons": "Ujiarpur",
+   "mp": "Nityanand Rai",
+   "o": "mos",
+   "ot": "Minister of State, Home Affairs",
+   "listed_as": "Shri Nityanand Rai"
+  },
+  {
+   "state": "Uttar Pradesh",
+   "cons": "Mirzapur",
+   "mp": "Anupriya Patel",
+   "o": "mos",
+   "ot": "Minister of State, Health and Family Welfare + 1 more",
+   "listed_as": "Smt. Anupriya Patel"
+  },
+  {
+   "state": "Karnataka",
+   "cons": "Tumkur",
+   "mp": "V Somanna",
+   "o": "mos",
+   "ot": "Minister of State, Jal Shakti + 1 more",
+   "listed_as": "Shri V. Somanna"
+  },
+  {
+   "state": "Andhra Pradesh",
+   "cons": "Guntur",
+   "mp": "Chandra Sekhar Pemmasani",
+   "o": "mos",
+   "ot": "Minister of State, Rural Development + 1 more",
+   "listed_as": "Dr. Chandra Sekhar Pemmasani"
+  },
+  {
+   "state": "Uttar Pradesh",
+   "cons": "Agra",
+   "mp": "S P Singh Baghel",
+   "o": "mos",
+   "ot": "Minister of State, Fisheries, Animal Husbandry and Dairying + 1 more",
+   "listed_as": "Prof. S. P. Singh Baghel"
+  },
+  {
+   "state": "Karnataka",
+   "cons": "Bangalore North",
+   "mp": "Shobha Karandlaje",
+   "o": "mos",
+   "ot": "Minister of State, Micro, Small and Medium Enterprises + 1 more",
+   "listed_as": "Sushri Shobha Karandlaje"
+  },
+  {
+   "state": "Uttar Pradesh",
+   "cons": "Gonda",
+   "mp": "Kirti Vardhan Singh",
+   "o": "mos",
+   "ot": "Minister of State, Environment, Forest and Climate Change + 1 more",
+   "listed_as": "Shri Kirti Vardhan Singh"
+  },
+  {
+   "state": "West Bengal",
+   "cons": "Bangaon",
+   "mp": "Shantanu Thakur",
+   "o": "mos",
+   "ot": "Minister of State, Ports, Shipping and Waterways",
+   "listed_as": "Shri Shantanu Thakur"
+  },
+  {
+   "state": "Kerala",
+   "cons": "Thrissur",
+   "mp": "Suresh Gopi",
+   "o": "mos",
+   "ot": "Minister of State, Petroleum and Natural Gas + 1 more",
+   "listed_as": "Shri Suresh Gopi"
+  },
+  {
+   "state": "Uttarakhand",
+   "cons": "Almora",
+   "mp": "Ajay Tamta",
+   "o": "mos",
+   "ot": "Minister of State, Road Transport and Highways",
+   "listed_as": "Shri Ajay Tamta"
+  },
+  {
+   "state": "Telangana",
+   "cons": "Karimnagar",
+   "mp": "Bandi Sanjay Kumar",
+   "o": "mos",
+   "ot": "Minister of State, Home Affairs",
+   "listed_as": "Shri Bandi Sanjay Kumar"
+  },
+  {
+   "state": "Uttar Pradesh",
+   "cons": "Bansgaon",
+   "mp": "Kamlesh Paswan",
+   "o": "mos",
+   "ot": "Minister of State, Rural Development",
+   "listed_as": "Shri Kamlesh Paswan"
+  },
+  {
+   "state": "Rajasthan",
+   "cons": "Ajmer",
+   "mp": "Bhagirath Choudhary",
+   "o": "mos",
+   "ot": "Minister of State, Agriculture and Farmers Welfare",
+   "listed_as": "Shri Bhagirath Choudhary"
+  },
+  {
+   "state": "Jharkhand",
+   "cons": "Ranchi",
+   "mp": "Sanjay Seth",
+   "o": "mos",
+   "ot": "Minister of State, Defence",
+   "listed_as": "Shri Sanjay Seth"
+  },
+  {
+   "state": "Madhya Pradesh",
+   "cons": "Betul",
+   "mp": "Durgadas D D Uikey",
+   "o": "mos",
+   "ot": "Minister of State, Tribal Affairs",
+   "listed_as": "Shri Durgadas Uikey"
+  },
+  {
+   "state": "Maharashtra",
+   "cons": "Raver",
+   "mp": "Raksha Nikhil Khadse",
+   "o": "mos",
+   "ot": "Minister of State, Youth Affairs and Sports",
+   "listed_as": "Smt. Raksha Nikhil Khadse"
+  },
+  {
+   "state": "West Bengal",
+   "cons": "Balurghat",
+   "mp": "Sukanta Majumdar",
+   "o": "mos",
+   "ot": "Minister of State, Education + 1 more",
+   "listed_as": "Shri Sukanta Majumdar"
+  },
+  {
+   "state": "Madhya Pradesh",
+   "cons": "Dhar",
+   "mp": "Savitri Thakur",
+   "o": "mos",
+   "ot": "Minister of State, Women and Child Development",
+   "listed_as": "Smt. Savitri Thakur"
+  },
+  {
+   "state": "Chhattisgarh",
+   "cons": "Bilaspur",
+   "mp": "Tokhan Sahu",
+   "o": "mos",
+   "ot": "Minister of State, Housing and Urban Affairs",
+   "listed_as": "Shri Tokhan Sahu"
+  },
+  {
+   "state": "Bihar",
+   "cons": "Muzaffarpur",
+   "mp": "Raj Bhushan Choudhary",
+   "o": "mos",
+   "ot": "Minister of State, Jal Shakti",
+   "listed_as": "Shri Raj Bhushan Choudhary"
+  },
+  {
+   "state": "Andhra Pradesh",
+   "cons": "Narsapuram",
+   "mp": "Srinivasa Varma B J P Varma Bhupathiraju",
+   "o": "mos",
+   "ot": "Minister of State, Heavy Industries + 1 more",
+   "listed_as": "Shri Bhupathi Raju Srinivasa Varma"
+  },
+  {
+   "state": "Delhi",
+   "cons": "East Delhi",
+   "mp": "Harsh Malhotra",
+   "o": "mos",
+   "ot": "Minister of State, Corporate Affairs + 1 more",
+   "listed_as": "Shri Harsh Malhotra"
+  },
+  {
+   "state": "Gujarat",
+   "cons": "Bhavnagar",
+   "mp": "Nimuben Jayantibhai Bambhaniya",
+   "o": "mos",
+   "ot": "Minister of State, Consumer Affairs, Food and Public Distribution",
+   "listed_as": "Smt. Nimuben Jayantibhai Bambhaniya"
+  },
+  {
+   "state": "Maharashtra",
+   "cons": "Pune",
+   "mp": "Murlidhar Mohol",
+   "o": "mos",
+   "ot": "Minister of State, Cooperation + 1 more",
+   "listed_as": "Shri Murlidhar Mohol"
+  },
+  {
+   "state": "Rajasthan",
+   "cons": "Kota",
+   "mp": "Om Birla",
+   "o": "spk",
+   "ot": "Speaker of the Lok Sabha",
+   "listed_as": "Shri Om Birla"
+  }
+ ],
+ "rs": [
+  {
+   "mpsno": 2204,
+   "state": "Gujarat",
+   "mp": "Jagat Prakash Nadda",
+   "o": "cab",
+   "ot": "Cabinet Minister, Health and Family Welfare + 1 more",
+   "listed_as": "Shri Jagat Prakash Nadda"
+  },
+  {
+   "mpsno": 2288,
+   "state": "Karnataka",
+   "mp": "Nirmala Sitharaman",
+   "o": "cab",
+   "ot": "Cabinet Minister, Finance + 1 more",
+   "listed_as": "Smt. Nirmala Sitharaman"
+  },
+  {
+   "mpsno": 2426,
+   "state": "Gujarat",
+   "mp": "S. Jaishankar",
+   "o": "cab",
+   "ot": "Cabinet Minister, External Affairs",
+   "listed_as": "Dr. Subrahmanyam Jaishankar"
+  },
+  {
+   "mpsno": 2425,
+   "state": "Odisha",
+   "mp": "Ashwini Vaishnaw",
+   "o": "cab",
+   "ot": "Cabinet Minister, Railways + 2 more",
+   "listed_as": "Shri Ashwini Vaishnaw"
+  },
+  {
+   "mpsno": 2371,
+   "state": "Madhya Pradesh",
+   "mp": "Hardeep Singh Puri",
+   "o": "cab",
+   "ot": "Cabinet Minister, Petroleum and Natural Gas",
+   "listed_as": "Shri Hardeep Singh Puri"
+  },
+  {
+   "mpsno": 2551,
+   "state": "Uttar Pradesh",
+   "mp": "Jayant Chaudhary",
+   "o": "mosic",
+   "ot": "Minister of State (Independent Charge), Skill Development and Entrepreneurship + 1 more",
+   "listed_as": "Shri Jayant Chaudhary"
+  },
+  {
+   "mpsno": 2248,
+   "state": "Maharashtra",
+   "mp": "Ramdas Bandu Athawale",
+   "o": "mos",
+   "ot": "Minister of State, Social Justice and Empowerment",
+   "listed_as": "Shri Ramdas Athawale"
+  },
+  {
+   "mpsno": 2268,
+   "state": "Bihar",
+   "mp": "Ram Nath Thakur",
+   "o": "mos",
+   "ot": "Minister of State, Agriculture and Farmers Welfare",
+   "listed_as": "Shri Ram Nath Thakur"
+  },
+  {
+   "mpsno": 2435,
+   "state": "Bihar",
+   "mp": "Satish Chandra Dubey",
+   "o": "mos",
+   "ot": "Minister of State, Coal + 1 more",
+   "listed_as": "Shri Satish Chandra Dubey"
+  },
+  {
+   "mpsno": 2510,
+   "state": "Assam",
+   "mp": "Pabitra Margherita",
+   "o": "mos",
+   "ot": "Minister of State, External Affairs + 1 more",
+   "listed_as": "Shri Pabitra Margherita"
+  },
+  {
+   "mpsno": 2269,
+   "state": "Nominated",
+   "mp": "Shri Harivansh",
+   "o": "dch",
+   "ot": "Deputy Chairman of the Rajya Sabha",
+   "listed_as": "Shri Harivansh"
+  }
+ ]
+}

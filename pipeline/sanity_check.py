@@ -38,7 +38,10 @@ elif not (en.get('mpMeta') and en.get('states') and en.get('neverTotal')):
 else:
     # The never-asked stat renders from THREE sources that must agree:
     # hero/og:title (neverTotal), hemicycle red dots (mpDir n==0), state cards
-    hemi = sum(1 for members in en['mpDir'].values() for m in members if not m.get('n'))
+    # Office-holders (ministers, presiding officers) are stamped by
+    # apply_offices.py and are NOT counted: they cannot ask questions.
+    hemi = sum(1 for members in en['mpDir'].values() for m in members
+               if not m.get('n') and not m.get('o'))
     st_never = sum(s.get('never', 0) for s in en['states'].values())
     if not (en['neverTotal'] == hemi == st_never):
         errors.append(f"never-asked mismatch: neverTotal={en['neverTotal']} "
@@ -48,11 +51,26 @@ else:
                       f"record count {len(ds['records'])} - enrichment drifted from dataset")
     if en.get('rsDir'):
         rs_n = sum(len(v) for v in en['rsDir'].values())
-        rs_never = sum(1 for v in en['rsDir'].values() for m in v if not m.get('n'))
+        rs_never = sum(1 for v in en['rsDir'].values() for m in v
+                       if not m.get('n') and not m.get('o'))
         if en.get('rsSitting') != rs_n:
             errors.append(f"rsSitting {en.get('rsSitting')} != rsDir member count {rs_n}")
         if en.get('rsNeverTotal') != rs_never:
             errors.append(f"rsNeverTotal {en.get('rsNeverTotal')} != rsDir n==0 count {rs_never}")
+
+    # Office-holders: the stamped entries must match the declared counts, and
+    # the step must have run (a refresh that skips apply_offices.py would put
+    # every minister back on the never-asked list).
+    if 'officeLS' not in en:
+        errors.append('enrich.json has no officeLS - apply_offices.py did not run')
+    else:
+        for key, dirname in (('officeLS', 'mpDir'), ('officeRS', 'rsDir')):
+            stamped = sum(1 for v in (en.get(dirname) or {}).values() for m in v if m.get('o'))
+            if en.get(key) != stamped:
+                errors.append(f'{key} {en.get(key)} != {dirname} entries carrying an office {stamped}')
+        ls_n = sum(len(v) for v in en['mpDir'].values())
+        if en.get('sittingLS18') != ls_n:
+            errors.append(f"sittingLS18 {en.get('sittingLS18')} != mpDir member count {ls_n}")
 
     # MP photo coverage. Photos are proxied per /mpimg/ (site/vercel.json), so a
     # malformed id renders a broken frame for a named person - check shape, and

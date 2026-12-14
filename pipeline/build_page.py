@@ -39,6 +39,15 @@ def die(msg: str) -> None:
     sys.exit(1)
 
 
+def office_as_on(iso: str) -> str:
+    """'2026-11-30' -> '30 November 2026' ('' when the office step has not run)."""
+    try:
+        y, m, d = iso.split('-')
+        return f"{int(d)} {MONTHS_FULL[int(m) - 1]} {y}"
+    except Exception:
+        return ''
+
+
 def fmt_in(n: int) -> str:
     """Indian-style digit grouping, matching JS toLocaleString('en-IN')."""
     s = str(int(n))
@@ -148,6 +157,11 @@ def compute_tokens(dataset: dict, enrich: dict) -> dict:
         'TOTAL': fmt_in(total),
         'NEVER': fmt_in(enrich.get('neverTotal', 0)),
         'SITTING': fmt_in(enrich.get('sittingLS18', 540)),
+        # MPs free to ask: sitting members minus ministers and presiding officers
+        'ELIGIBLE': fmt_in(enrich.get('sittingLS18', 540) - enrich.get('officeLS', 0)),
+        'OFFICE_LS': fmt_in(enrich.get('officeLS', 0)),
+        'OFFICE_RS': fmt_in(enrich.get('officeRS', 0)),
+        'OFFICE_AS_ON': office_as_on(enrich.get('officeAsOn', '')),
         'HITRUN': fmt_in(tag_count(dataset, 'Hit and Run')),
         'DRUNK': fmt_in(tag_count(dataset, 'Drunk/Drink Driving')),
         'PED': fmt_in(tag_count(dataset, 'Pedestrian Safety')),

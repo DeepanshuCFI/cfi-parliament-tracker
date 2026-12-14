@@ -80,12 +80,12 @@ jobs:
             echo "Monthly reconciliation found drift between ENRICH.mpDir/rsDir and the live sansad.in rosters."
             echo
             echo '```'
-            grep -E '^   (MISSING|DEPARTED|UNMATCHED|DRIFT)' /tmp/roster.txt | head -40
+            grep -E '^   (MISSING|DEPARTED|UNMATCHED|DRIFT|OFFICE)' /tmp/roster.txt | head -40
             echo '```'
             echo
             echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
             echo
-            echo "REPORT-ONLY by design - nothing was changed. Repairs are manual: verify party/defection data before writing (15 Aug 2026: sansad's surprising TMC->BJP party labels were RIGHT and prior knowledge wrong). Follow the repair notes in pipeline/verify_roster.py - setdefault for previously-vacant rsDir states, keep sitting/never counts three-way consistent, rerun fetch_rs_photos.py + fetch_mp_emails.py after turnover - then close this issue."
+            echo "REPORT-ONLY by design - nothing was changed. Repairs are manual: verify party/defection data before writing (15 Aug 2026: sansad's surprising TMC->BJP party labels were RIGHT and prior knowledge wrong). Follow the repair notes in pipeline/verify_roster.py - setdefault for previously-vacant rsDir states, keep sitting/never counts three-way consistent, rerun fetch_rs_photos.py + fetch_mp_emails.py after turnover - then close this issue. OFFICE lines mean the Council of Ministers changed: re-read the Cabinet Secretariat list, update data/office_holders.json (as_on + checked), run pipeline/apply_offices.py."
           } > /tmp/roster_issue.txt
           if [ -n "$NUM" ] && [ "$NUM" != "null" ]; then
             gh issue comment "$NUM" --body-file /tmp/roster_issue.txt
