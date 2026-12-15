@@ -11,7 +11,8 @@ Secretariat's Council of Ministers list) and, on data/enrich.json:
 
   - sets  o  (role code) and  ot  (role as shown on the card) on each matching
     mpDir / rsDir entry, and clears both from everyone else, so a member who
-    leaves office goes back to being counted on the next run;
+    leaves office goes back to being counted on the next run; rt=1 is carried
+    over for the Road Transport and Highways ministers (their letter differs);
   - recounts the never-asked figures WITHOUT office-holders:
         neverTotal, states[*].never   (Lok Sabha)
         rsNeverTotal                  (Rajya Sabha)
@@ -68,8 +69,11 @@ def main():
     for st, members in enrich.get('mpDir', {}).items():
         for m in members:
             o = ls_want.get((st, m.get('c')))
+            m.pop('rt', None)
             if o and o.get('mp') == m.get('mp'):
                 m['o'], m['ot'] = o['o'], o['ot']
+                if o.get('rt'):
+                    m['rt'] = 1
                 found_ls.add((st, m.get('c')))
             else:
                 m.pop('o', None)
@@ -77,8 +81,11 @@ def main():
     for st, members in enrich.get('rsDir', {}).items():
         for m in members:
             o = rs_want.get(rs_mpsno(m))
+            m.pop('rt', None)
             if o:
                 m['o'], m['ot'] = o['o'], o['ot']
+                if o.get('rt'):
+                    m['rt'] = 1
                 found_rs.add(rs_mpsno(m))
             else:
                 m.pop('o', None)

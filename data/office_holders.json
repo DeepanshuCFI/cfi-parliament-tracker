@@ -1,5 +1,5 @@
 {
- "_comment": "Sitting MPs who hold an office that does not ask questions: the Union Council of Ministers (ministers answer questions) and the presiding officers. pipeline/apply_offices.py stamps these onto enrich.json and leaves them out of the never-asked counts. Hand-maintained: update when the council changes, then set as_on and checked. Lok Sabha entries join on state + constituency, Rajya Sabha entries on the sansad member number.",
+ "_comment": "Sitting MPs who hold an office that does not ask questions: the Union Council of Ministers (ministers answer questions) and the presiding officers. pipeline/apply_offices.py stamps these onto enrich.json and leaves them out of the never-asked counts. Hand-maintained: update when the council changes, then set as_on and checked. Lok Sabha entries join on state + constituency, Rajya Sabha entries on the sansad member number. rt: true marks the ministers of Road Transport and Highways (ot can hide a second portfolio behind '+ 1 more'); the letter draft on the page words their request differently.",
  "council_source": "https://cabsec.gov.in/about-us/council-of-ministers",
  "as_on": "2026-11-30",
  "checked": "2026-12-14",
@@ -35,6 +35,7 @@
    "mp": "Nitin Jairam Gadkari",
    "o": "cab",
    "ot": "Cabinet Minister, Road Transport and Highways",
+   "rt": true,
    "listed_as": "Shri Nitin Jairam Gadkari"
   },
   {
@@ -347,6 +348,7 @@
    "mp": "Ajay Tamta",
    "o": "mos",
    "ot": "Minister of State, Road Transport and Highways",
+   "rt": true,
    "listed_as": "Shri Ajay Tamta"
   },
   {
@@ -443,6 +445,7 @@
    "mp": "Harsh Malhotra",
    "o": "mos",
    "ot": "Minister of State, Corporate Affairs + 1 more",
+   "rt": true,
    "listed_as": "Shri Harsh Malhotra"
   },
   {

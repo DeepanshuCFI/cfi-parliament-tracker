@@ -1437,12 +1437,16 @@ $('mpSearch').addEventListener('keydown', ev => {
 });
 document.addEventListener('click', ev => { if(!ev.target.closest('.mpsearch-wrap')) hideMPRes(); });
 
-// DRAFT, NOT YET APPROVED: a third letter for ministers. The two citizen letters
-// below are sign-off-locked and neither fits a minister (one asks them to raise a
-// question, the other thanks them for asking). Until this wording is approved the
-// flag stays false and office-holders get no letter button at all.
-const OFFICE_LETTER = false;
-const canWriteTo = e => !!e.em && (!e.o || (OFFICE_LETTER && !isPresiding(e)));
+// A third letter, for ministers. The two citizen letters below do not fit a
+// minister (one asks them to raise a question, the other thanks them for asking).
+// Wording approved by Deep on 15 Dec 2026 and sign-off-locked like the other two:
+// do not change the text without his OK. Setting the flag false removes the
+// letter button from every office-holder.
+// No letter for the presiding officers (they are not part of the government) or
+// the Prime Minister (the "use your voice within the government" ask does not fit).
+const OFFICE_LETTER = true;
+const officeLetterFor = e => OFFICE_LETTER && !isPresiding(e) && e.o!=='pm';
+const canWriteTo = e => !!e.em && (!e.o || officeLetterFor(e));
 function mpMailto(e, st, cons, rs){
   if(!canWriteTo(e)) return '';
   const url = location.origin + location.pathname;
@@ -1457,15 +1461,18 @@ function mpMailto(e, st, cons, rs){
   let subject, body;
   if(e.o){
     const place = rs ? (st==='Nominated' ? 'every part of the country' : st) : cons;
+    const ask = e.rt
+      ? `Road safety is part of your charge as ${e.o==='cab' ? 'Minister' : 'Minister of State'} for Road Transport and Highways. I request you to keep reducing road deaths at the centre of the Ministry's work, and to support safer roads in ${place}.`
+      : `As a member of the Union Council of Ministers, you answer Parliament's questions rather than ask them. I request you to use your voice within the government to keep road safety a priority, and to support safer roads in ${place}.`;
     subject = rs ? "A citizen's request: please champion road safety in government"
                  : 'A request from your constituency: please champion road safety in government';
     body = `Respected ${e.mp} ji,
 
 ${intro}
 
-India loses more than 1.7 lakh lives to road crashes every year — and no state or constituency is spared. Unsafe roads, weak enforcement and missing trauma care are problems we live with every day.
+India loses more than 1.7 lakh lives to road crashes every year, and no state or constituency is spared. Safer road design, stricter enforcement and better trauma care all need the government's sustained attention.
 
-As a member of the Union Council of Ministers, you answer Parliament's questions rather than ask them. I request you to use your voice within the government to keep road safety a priority, and to support safer roads in ${place}.
+${ask}
 
 Road Safety in Parliament, a public dashboard by Crashfree India, tracks every road-safety question asked in Parliament: ${url}
 
@@ -1528,7 +1535,8 @@ function actionsHTML(e, mailto, writeLabel, share){
 }
 function contactNoteHTML(e, writeLabel, profileUrl, houseName){
   if(canWriteTo(e)) return `<div class="mpf-note">“${writeLabel}” opens a ready draft in your email app, addressed to this MP's official parliamentary email (${esc(e.em)}) — add your name and personalise it before sending. It goes from your inbox, in your voice.</div>`;
-  if(e.o) return `<div class="mpf-note">This page offers letter drafts only for MPs who can ask questions. You can reach this member through <a href="${profileUrl}" target="_blank" rel="noopener">their official ${houseName} profile</a>.</div>`;
+  if(e.o && officeLetterFor(e)) return `<div class="mpf-note">sansad.in publishes no official email for this member, so there is no letter draft. You can reach them through <a href="${profileUrl}" target="_blank" rel="noopener">their official ${houseName} profile</a>.</div>`;
+  if(e.o) return `<div class="mpf-note">${OFFICE_LETTER ? 'This page offers no letter draft for this office.' : 'This page offers letter drafts only for MPs who can ask questions.'} You can reach this member through <a href="${profileUrl}" target="_blank" rel="noopener">their official ${houseName} profile</a>.</div>`;
   return `<div class="mpf-note">sansad.in publishes no official email for this MP — you can still reach them via <a href="${profileUrl}" target="_blank" rel="noopener">their official ${houseName} profile</a>.</div>`;
 }
 function renderMPFind(st, cons){
