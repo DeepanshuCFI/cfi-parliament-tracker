@@ -102,6 +102,13 @@
       "deferred_excludes": 0,
       "source": "keyword+claude-haiku-4-5",
       "notes": "llm-reviewed 33/33 | overrides: 0 | spend this month: $0.11"
+    },
+    {
+      "candidates": 30,
+      "added": 2,
+      "deferred_excludes": 0,
+      "source": "keyword+claude-haiku-4-5",
+      "notes": "llm-reviewed 30/30 | overrides: 2 | spend this month: $0.01"
     }
   ],
   "overrides": [
@@ -167,6 +174,20 @@
       "keyword": false,
       "llm": true,
       "reason": "High-risk road corridors implies crash/accident focus"
+    },
+    {
+      "title": "Non-functional streetlights and public safety",
+      "ministry": "Urban",
+      "keyword": false,
+      "llm": true,
+      "reason": "Streetlights and public safety include pedestrian/NMT safety"
+    },
+    {
+      "title": "Institutionalisation of a Dig-Once Policy to protect urban road infrastructure",
+      "ministry": "Urban",
+      "keyword": false,
+      "llm": true,
+      "reason": "Dig-Once protects road infrastructure integrity and safety"
     }
   ]
 }

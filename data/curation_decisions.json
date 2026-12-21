@@ -9160,5 +9160,185 @@
     "title": "Unauthorized construction and encroachment on national highways",
     "ministry": "MoRTH",
     "source": "editor ruling 23 Nov 2026: encroachment on highways and roadsides is in scope"
+  },
+  "RS||Urban|272|S|5": {
+    "include": false,
+    "title": "Contamination of urban piped drinking water",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|S|10": {
+    "include": false,
+    "title": "PRAGATI-50 initiative for model cities",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|60": {
+    "include": false,
+    "title": "Expansion of metro rail network",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|61": {
+    "include": false,
+    "title": "Affordable Rental Housing for families",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|63": {
+    "include": false,
+    "title": "Challenges before Dumpsite Remediation Accelerator Programme",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|64": {
+    "include": false,
+    "title": "Industrial reuse of treated wastewater in Punjab",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|69": {
+    "include": false,
+    "title": "Delayed housing projects and accountability of banks and developers",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|70": {
+    "include": false,
+    "title": "AMRUT 2.0 scheme and urban infrastructure",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|72": {
+    "include": false,
+    "title": "Special financial assistance",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|74": {
+    "include": false,
+    "title": "Shifting of HUDCO office from Kokrajhar to Guwahati",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|75": {
+    "include": false,
+    "title": "Parliamentary infrastructure and facilities for Members of Parliament",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|77": {
+    "include": false,
+    "title": "Utilization of central funds and water supply coverage in Punjab",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|78": {
+    "include": false,
+    "title": "Status of AMRUT in Odisha",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|79": {
+    "include": false,
+    "title": "Development of age-friendly cities",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|81": {
+    "include": false,
+    "title": "Status of Amaravati phase 1 administrative building",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|85": {
+    "include": false,
+    "title": "Implementation of Construction and Demolition Waste Management Rules, 2025",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|87": {
+    "include": false,
+    "title": "Affordable housing and rental housing complexes",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|147": {
+    "include": false,
+    "title": "Treatment capacity vis-à-vis sewage generation",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|62": {
+    "include": false,
+    "title": "Steps to overhaul RERA and protect homebuyers",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|68": {
+    "include": false,
+    "title": "Smart Cities Mission",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|71": {
+    "include": false,
+    "title": "Progress under ARH vertical of PMAY–Urban 2.0",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|73": {
+    "include": false,
+    "title": "Sustainable and climate-resilient urban infrastructure",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|76": {
+    "include": false,
+    "title": "Status of Smart Cities Mission in Warangal",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|82": {
+    "include": false,
+    "title": "Expansion of the Affordable Rental Housing component of PMAY-U 2.0, MP and Rajasthan",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|86": {
+    "include": false,
+    "title": "Housing for urban population",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|65": {
+    "include": false,
+    "title": "Ward-wise details of works and expenditure under AMRUT 2.0, SCM and SBM-U 2.0 in Jammu and Kashmir",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|66": {
+    "include": true,
+    "title": "Non-functional streetlights and public safety",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|80": {
+    "include": false,
+    "title": "Implementation and progress of PMAY in Keralam",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|67": {
+    "include": true,
+    "title": "Institutionalisation of a Dig-Once Policy to protect urban road infrastructure",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Urban|272|U|84": {
+    "include": false,
+    "title": "Policy for Cyclone-Resilient Coastal Cities",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
   }
 }
