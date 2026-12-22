@@ -4,21 +4,21 @@
   "fetched": {
     "RS/MoRTH": 0,
     "LS/MoRTH": 0,
-    "RS/Health": 0,
+    "RS/Health": 63,
     "LS/Health": 0,
     "RS/Heavy": 0,
-    "LS/Heavy": 0,
+    "LS/Heavy": 12,
     "RS/Urban": 30,
     "LS/Urban": 0,
     "RS/Home": 0,
-    "LS/Home": 0
+    "LS/Home": 12
   },
-  "new_candidates": 30,
+  "new_candidates": 87,
   "rollover_alert": null,
   "failing_streaks": {},
   "session_totals": {
-    "ls_total": 250,
-    "rs_total": 175
+    "ls_total": 500,
+    "rs_total": 350
   },
-  "keyword_included": 0
+  "keyword_included": 3
 }

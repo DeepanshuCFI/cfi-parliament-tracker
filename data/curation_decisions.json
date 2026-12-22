@@ -9340,5 +9340,527 @@
     "title": "Policy for Cyclone-Resilient Coastal Cities",
     "ministry": "Urban",
     "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|S|17": {
+    "include": false,
+    "title": "Additional CGHS Wellness Centres in Keralam",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|S|22": {
+    "include": false,
+    "title": "Cancer deaths among children",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|S|23": {
+    "include": false,
+    "title": "Food safety inspection of quick-commerce platforms",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|S|27": {
+    "include": false,
+    "title": "Prevalence of diseases in the country",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|S|28": {
+    "include": false,
+    "title": "Health implications of air pollution in Delhi",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|S|30": {
+    "include": false,
+    "title": "Mismanagement of public healthcare services in Keralam",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|202": {
+    "include": false,
+    "title": "Consumer  complaints  against F&B products",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|247": {
+    "include": false,
+    "title": "costs and hospital dues to patients under AB-PMJAY",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|248": {
+    "include": false,
+    "title": "Setting up new AIIMS and upgrading existing medical colleges under PMSSY",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|249": {
+    "include": false,
+    "title": "Status of DCCCS in the country",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|250": {
+    "include": false,
+    "title": "Affordable accessible and quality healthcare for all",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|251": {
+    "include": false,
+    "title": "Expansion of Ayushman Bharat healthcare coverage",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|252": {
+    "include": false,
+    "title": "Strengthening public healthcare infrastructure",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|253": {
+    "include": false,
+    "title": "Financial assistance and treatment facilities for cancer patients",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|254": {
+    "include": false,
+    "title": "Fund allocation under NPCCHH",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|255": {
+    "include": false,
+    "title": "Tracking heat-related illnesses on IHIP",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|256": {
+    "include": false,
+    "title": "Microplastics in everyday food",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|257": {
+    "include": false,
+    "title": "Nationwide recall mechanism for substandard medicines",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|258": {
+    "include": false,
+    "title": "Expansion of advanced healthcare facilities in western Uttar Pradesh",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|259": {
+    "include": false,
+    "title": "Prevention of cancer and modern treatment facilities",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|260": {
+    "include": false,
+    "title": "Establishment of AAMs in the country",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|261": {
+    "include": false,
+    "title": "Affordable cancer diagnostics through Government institutions in Punjab",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|262": {
+    "include": false,
+    "title": "Social protection and healthcare for persons living with HIV",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|263": {
+    "include": false,
+    "title": "Shortage of specialist doctors in Odisha",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|265": {
+    "include": false,
+    "title": "Nurse-to-patient ratio in Government hospitals",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|267": {
+    "include": false,
+    "title": "Sale of energy drinks to children",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|268": {
+    "include": false,
+    "title": "Junk food near schools",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|269": {
+    "include": false,
+    "title": "Various types of health supplements",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|270": {
+    "include": false,
+    "title": "Progress on 5,000 additional PG medical seats under phase-III of CSS",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|271": {
+    "include": false,
+    "title": "HPV vaccination coverage under the national HPV vaccination campaign",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|272": {
+    "include": false,
+    "title": "Deaths of children linked to cough syrups",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|273": {
+    "include": false,
+    "title": "AB-PMJAY empanelment, claims, & grievance redressal",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|274": {
+    "include": false,
+    "title": "Prevalence of anaemia in women and children",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|275": {
+    "include": false,
+    "title": "Child malnutrition and the fall in breastfeeding",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|276": {
+    "include": false,
+    "title": "Healthcare infrastructure and shortage of medical professionals in Odisha",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|277": {
+    "include": true,
+    "title": "Emergency and trauma care in district hospitals",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|278": {
+    "include": false,
+    "title": "Jump in serious adverse events caused by medical devices",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|279": {
+    "include": false,
+    "title": "Ultra processed food and food high in fats, salts and sugars",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|280": {
+    "include": false,
+    "title": "Statutory regulation, integrity oversight and funding expansion for medical research",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|281": {
+    "include": false,
+    "title": "Deaths and serious injuries caused to citizens by attacks of stray dogs and cattle",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|282": {
+    "include": false,
+    "title": "Prevention of spurious and adulterated drugs",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|283": {
+    "include": false,
+    "title": "Inspection of pharmaceutical manufacturing units",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|284": {
+    "include": false,
+    "title": "Enrollment of senior citizens under Ayushman Vay Vandana Scheme",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|285": {
+    "include": false,
+    "title": "Counterfeit anti-rabies vaccines",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|286": {
+    "include": false,
+    "title": "Delay in the construction of the Government Medical College, Gondia",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|287": {
+    "include": false,
+    "title": "Persistence of malaria burden in 33 high-burden districts",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|288": {
+    "include": false,
+    "title": "Regulating individuals who practice medicine without valid medical qualifications and registration",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|289": {
+    "include": false,
+    "title": "Increase of Cancer patients in Punjab",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|290": {
+    "include": true,
+    "title": "Strengthening emergency and trauma care facilities in the country",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|291": {
+    "include": false,
+    "title": "Licensing of nutraceuticals and proof of health claims",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|292": {
+    "include": false,
+    "title": "Operationalisation of CGHS wellness centre at Dharamshala, Himachal Pradesh",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|293": {
+    "include": false,
+    "title": "World Obesity Atlas 2026 findings for Indian children",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|294": {
+    "include": false,
+    "title": "Comprehensive healthcare protection and financial security for senior citizens",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|295": {
+    "include": false,
+    "title": "AB-PMJAY and National Sickle Cell  Anaemia Elimination Mission in Chhattisgarh",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|296": {
+    "include": false,
+    "title": "Beneficiaries covered under AB-PMJAY",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|297": {
+    "include": false,
+    "title": "TB elimination and youth-led public health initiatives",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|298": {
+    "include": true,
+    "title": "Strengthening emergency and trauma care infrastructure in district hospitals",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|299": {
+    "include": false,
+    "title": "Health Sector Specific Grants to Telangana",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|300": {
+    "include": false,
+    "title": "FSSAI inspection of units",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|301": {
+    "include": false,
+    "title": "Emergency medicine and diagnostic facilities in public hospitals",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|302": {
+    "include": false,
+    "title": "Impact of front-of-pack nutritional labelling and regulation of health and nutritional claims on packaged foods",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|303": {
+    "include": false,
+    "title": "Control of mercury-contaminated cosmetics and enforcement of safety standards",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|304": {
+    "include": false,
+    "title": "Import gateways for pharmaceutical products and medical devices in Tamil Nadu",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|433": {
+    "include": false,
+    "title": "Scheme for Enhancement of Competitiveness in the Indian Capital Good Sector",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|400": {
+    "include": false,
+    "title": "HMT Machine Tools Ltd.",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|398": {
+    "include": false,
+    "title": "Industrial Water Efficiency and Sustainable Water Use in Manufacturing",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|336": {
+    "include": false,
+    "title": "Scheme for Enhancement of Construction and Infrastructure Equipment (CIE)",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|335": {
+    "include": false,
+    "title": "Requirement of Bank Guarantee",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|280": {
+    "include": false,
+    "title": "Functional Central Public Sector Enterprises",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|279": {
+    "include": false,
+    "title": "Standardisation of EV Charging Connectors",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|275": {
+    "include": false,
+    "title": "Assistance under PLI Scheme for Industries of Ghaziabad",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|244": {
+    "include": false,
+    "title": "Sintered Rare Earth Permanent Magnets",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|241": {
+    "include": false,
+    "title": "Promotion of Electric Passenger Cars",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|233": {
+    "include": false,
+    "title": "Scheme for Automobile and Auto Components Industries",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|232": {
+    "include": false,
+    "title": "PM E-DRIVE Incentives for Electric Trucks",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|S|23": {
+    "include": false,
+    "title": "MANAS Helpline",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|460": {
+    "include": false,
+    "title": "Meeting of Narco Coordination Centre",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|448": {
+    "include": false,
+    "title": "Cyber Fraud Mitigation Centre",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|403": {
+    "include": false,
+    "title": "Fencing at India-Bangladesh Border",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|379": {
+    "include": false,
+    "title": "CRPF and BSF Group Centres in Haryana",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|366": {
+    "include": false,
+    "title": "New Criminal Laws",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|364": {
+    "include": false,
+    "title": "Police Network",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|319": {
+    "include": false,
+    "title": "Law and order and crime in Tamil Nadu",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|316": {
+    "include": false,
+    "title": "Cases under NDPS Act",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|309": {
+    "include": false,
+    "title": "Mumbai Terrorist Attack",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|269": {
+    "include": false,
+    "title": "Recruitment of CAPF",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|265": {
+    "include": false,
+    "title": "Cost of Privatisation of Electricity Distribution in  Chandigarh",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
   }
 }
