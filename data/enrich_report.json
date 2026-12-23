@@ -1,5 +1,5 @@
 {
-  "new_records_applied": 3,
+  "new_records_applied": 7,
   "unmatched_new_askers": [],
   "unresolved_askers_outstanding": [
     "M. Thambidurai"
@@ -7,15 +7,9 @@
   "healed_this_run": [],
   "left_never_asked_list": [
     {
-      "official": "Ujjwal Deorao Nikam",
-      "dataset_name": "Ujjwal Deorao Nikam",
-      "state": "Nominated",
-      "house": "RS"
-    },
-    {
-      "official": "Mansingh Meraman Parmar",
-      "dataset_name": "Mansingh Meraman Parmar",
-      "state": "Gujarat",
+      "official": "Menaka Guruswamy",
+      "dataset_name": "Menaka Guruswamy",
+      "state": "West Bengal",
       "house": "RS"
     }
   ]

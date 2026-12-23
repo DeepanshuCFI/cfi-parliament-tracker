@@ -116,6 +116,13 @@
       "deferred_excludes": 0,
       "source": "keyword+claude-haiku-4-5",
       "notes": "llm-reviewed 87/87 | overrides: 0 | spend this month: $0.02"
+    },
+    {
+      "candidates": 36,
+      "added": 7,
+      "deferred_excludes": 0,
+      "source": "keyword+claude-haiku-4-5",
+      "notes": "llm-reviewed 36/36 | overrides: 2 | spend this month: $0.03"
     }
   ],
   "overrides": [
@@ -195,6 +202,20 @@
       "keyword": false,
       "llm": true,
       "reason": "Dig-Once protects road infrastructure integrity and safety"
+    },
+    {
+      "title": "National Highway maintenance and quality monitoring",
+      "ministry": "MoRTH",
+      "keyword": false,
+      "llm": true,
+      "reason": "Quality monitoring implies road safety defect detection"
+    },
+    {
+      "title": "Advanced Traffic Management Systems",
+      "ministry": "MoRTH",
+      "keyword": false,
+      "llm": true,
+      "reason": "Traffic management and ITS systems on highways"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "session": "Winter Session 2026",
   "api_failures": [],
   "fetched": {
-    "RS/MoRTH": 0,
+    "RS/MoRTH": 21,
     "LS/MoRTH": 0,
     "RS/Health": 63,
     "LS/Health": 0,
@@ -10,15 +10,15 @@
     "LS/Heavy": 12,
     "RS/Urban": 30,
     "LS/Urban": 0,
-    "RS/Home": 0,
+    "RS/Home": 15,
     "LS/Home": 12
   },
-  "new_candidates": 87,
+  "new_candidates": 36,
   "rollover_alert": null,
   "failing_streaks": {},
   "session_totals": {
-    "ls_total": 500,
-    "rs_total": 350
+    "ls_total": 750,
+    "rs_total": 525
   },
-  "keyword_included": 3
+  "keyword_included": 5
 }
