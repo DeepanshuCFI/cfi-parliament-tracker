@@ -99,6 +99,13 @@ else:
         errors.append('site/index.html: const DATA count != 1')
     if re.search(r'__[A-Z]+__|\{\{[A-Z_]+\}\}', html):
         errors.append('site/index.html: unreplaced placeholders remain')
+    # analytics and the notice that tells visitors about it ship together
+    if html.count('googletagmanager.com/gtm.js?id=GTM-WFTKTVLQ') != 1:
+        errors.append('site/index.html: the Google tag must appear exactly once')
+    if 'class="ft-privacy"' not in html or 'crashfreeindia.org/privacy-policy' not in html:
+        errors.append('site/index.html: footer privacy note missing')
+    if 'googletagmanager.com' not in (SITE / 'vercel.json').read_text():
+        errors.append('site/vercel.json: the security policy blocks the Google tag')
     if len(html) < 500_000:
         errors.append(f'site/index.html suspiciously small ({len(html)} bytes) - fonts/logo missing?')
 

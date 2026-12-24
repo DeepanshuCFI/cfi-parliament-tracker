@@ -1,4 +1,11 @@
 <meta charset="utf-8">
+<!-- Google tag (GTM-WFTKTVLQ, sends to Google Analytics) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WFTKTVLQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Every road-safety question in Parliament since 2014 — all {{TOTAL}} across five ministries, reconciled against Parliament's own records. {{NEVER}} of {{ELIGIBLE}} Lok Sabha MPs who can ask questions have never asked one. A Crashfree India public database.">
 <meta property="og:title" content="{{TOTAL}} road-safety questions in Parliament. {{NEVER}} sitting MPs never asked one.">
@@ -406,6 +413,9 @@ footer{border-top:1px solid var(--border);background:#fff}
 .ft-bottom{margin-top:44px;padding-top:22px;border-top:1px solid var(--border)}
 .ft-bottom .copyright{font-size:14px;color:var(--muted)}
 .ft-bottom .tag-line{margin-top:10px;font-size:12px;line-height:1.6;color:var(--muted)}
+.ft-privacy{margin-top:10px;max-width:820px;font-size:13px;line-height:1.6;color:var(--muted)}
+.ft-privacy b{color:var(--dark);font-weight:600}
+.ft-privacy a{text-decoration:underline;text-underline-offset:2px}
 
 /* mobile (≤520px): header collapse, iOS zoom guard, tap targets */
 @media(max-width:520px){
@@ -749,6 +759,7 @@ footer{border-top:1px solid var(--border);background:#fff}
     </div>
     <div class="ft-bottom">
       <div class="copyright">© 2026 Crashfree India. All rights reserved.</div>
+      <p class="ft-privacy"><b>Privacy:</b> this site uses Google Analytics, which sets cookies, to count visits and see how the page is used, including the searches, filters and MPs people look up. We do not ask for your name or contact details here, and letters to MPs go from your own email app, not through us. You can block cookies in your browser and the site will still work. <a href="https://crashfreeindia.org/privacy-policy" target="_blank" rel="noopener">Read our privacy policy</a></p>
       <div class="tag-line">Source: official Lok Sabha &amp; Rajya Sabha records via sansad.in · Data period <span id="ftPeriod">{{PERIOD}}</span> · Refreshed daily during sessions · Independently compiled in good faith — errors possible, corrections welcome · Not affiliated with the Parliament of India</div>
     </div>
   </div>
