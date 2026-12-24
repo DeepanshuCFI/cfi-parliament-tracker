@@ -3,22 +3,22 @@
   "api_failures": [],
   "fetched": {
     "RS/MoRTH": 21,
-    "LS/MoRTH": 0,
+    "LS/MoRTH": 47,
     "RS/Health": 63,
     "LS/Health": 0,
     "RS/Heavy": 0,
     "LS/Heavy": 12,
     "RS/Urban": 30,
-    "LS/Urban": 0,
+    "LS/Urban": 32,
     "RS/Home": 15,
     "LS/Home": 12
   },
-  "new_candidates": 36,
+  "new_candidates": 79,
   "rollover_alert": null,
   "failing_streaks": {},
   "session_totals": {
-    "ls_total": 750,
+    "ls_total": 1000,
     "rs_total": 525
   },
-  "keyword_included": 5
+  "keyword_included": 7
 }

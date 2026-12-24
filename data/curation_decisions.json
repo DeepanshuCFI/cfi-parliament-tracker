@@ -10078,5 +10078,479 @@
     "title": "NDPS drug surge, trafficking routes and border security in Bihar",
     "ministry": "Home",
     "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|S|79": {
+    "include": false,
+    "title": "National Highway Projects in Odisha",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|S|73": {
+    "include": true,
+    "title": "Maintenance of Quality Standards of NHs",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|S|71": {
+    "include": true,
+    "title": "Road Accidents and Rectification of Blind Spots",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|S|67": {
+    "include": false,
+    "title": "NH Projects in Kosi-Seemanchal Region",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|919": {
+    "include": false,
+    "title": "Implementation of Bharatmala Pariyojana in Karnataka",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|905": {
+    "include": false,
+    "title": "Increase in Bitumen Prices",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|903": {
+    "include": true,
+    "title": "Cashless Treatment for Road Accident Victims",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|894": {
+    "include": false,
+    "title": "National Highway Projects in Telangana",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|890": {
+    "include": true,
+    "title": "Strengthening Road Safety through Safety Audits",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|881": {
+    "include": false,
+    "title": "Drainage along National Highway-727",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|879": {
+    "include": false,
+    "title": "Status of National Highways in Bulandshahr",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|855": {
+    "include": false,
+    "title": "Development of NH-744",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|854": {
+    "include": false,
+    "title": "Interchange at Delhi-Mumbai Expressway",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|851": {
+    "include": false,
+    "title": "Construction of Service Roads on National Highway-48",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|849": {
+    "include": false,
+    "title": "Construction of Roads in Dharashiv Region",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|848": {
+    "include": false,
+    "title": "Decarbonisation of Road Freight",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|841": {
+    "include": false,
+    "title": "Development of NH-766",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|832": {
+    "include": true,
+    "title": "Strengthening Road Safety on National Highways",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|831": {
+    "include": false,
+    "title": "Implementation of Vehicle Scrapping Policy",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|819": {
+    "include": false,
+    "title": "Road Construction Works under CRIF",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|816": {
+    "include": false,
+    "title": "Development of National Highways",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|814": {
+    "include": true,
+    "title": "Road Accidents",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|813": {
+    "include": false,
+    "title": "Performance-Rating Framework for National Highway Corridors",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|803": {
+    "include": false,
+    "title": "National Highway Link in West Bengal",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|799": {
+    "include": true,
+    "title": "Stray Cattle on Highways",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|796": {
+    "include": false,
+    "title": "Construction of Flyover",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|792": {
+    "include": false,
+    "title": "Excess Toll Collection",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|786": {
+    "include": false,
+    "title": "Road Connectivity Project between Vadhavan Port and NH-48",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|782": {
+    "include": false,
+    "title": "Status of Kochi Outer Ring Road",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|780": {
+    "include": true,
+    "title": "Road Accidents, Fatalities and Injuries",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|775": {
+    "include": false,
+    "title": "Arakkonam Bypass Road Project in Tamil Nadu",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|771": {
+    "include": false,
+    "title": "Environmental violation in National Highway Projects",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|770": {
+    "include": false,
+    "title": "National Highways in Tamil Nadu",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|768": {
+    "include": false,
+    "title": "Vehicle Scrappage Policy and Recycling Infrastructure",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|767": {
+    "include": false,
+    "title": "Development of National Highway Infrastructure in Eluru",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|761": {
+    "include": false,
+    "title": "Construction of Elevated Corridor at Panjappur",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|760": {
+    "include": false,
+    "title": "National Highway Projects in West Bengal",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|758": {
+    "include": false,
+    "title": "Upgradation and Expansion of National Highways in Telangana",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|754": {
+    "include": false,
+    "title": "Delay in Infrastructure Projects",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|750": {
+    "include": true,
+    "title": "Fitness Testing Stations",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|748": {
+    "include": true,
+    "title": "MLFF System on Highways",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|746": {
+    "include": false,
+    "title": "Delhi-Dehradun Expressway",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|744": {
+    "include": true,
+    "title": "Measures to Curb Road Accidents",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|733": {
+    "include": false,
+    "title": "Rationalisation of Brahmarakotlu user Fee Plaza on NH-75",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|724": {
+    "include": false,
+    "title": "Construction of National Highways",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|722": {
+    "include": false,
+    "title": "Declaration of Moradabad–Noorpur–Bijnor Road as National Highway",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|MoRTH|9|U|716": {
+    "include": false,
+    "title": "Ropeway Project in Malappuram",
+    "ministry": "MoRTH",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|S|66": {
+    "include": false,
+    "title": "Mitigation of Urban Flooding",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|883": {
+    "include": false,
+    "title": "Beneficiaries in Hassan City Corporation under PMAY-U 2.0",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|877": {
+    "include": false,
+    "title": "Performance and Beneficiary Coverage under PM SVANidhi in Puducherry",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|875": {
+    "include": false,
+    "title": "PM-eBus Sewa Scheme in Maharashtra",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|868": {
+    "include": false,
+    "title": "Swachh Survekshan Assessment and Legacy Waste Remediation in Bengaluru",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|866": {
+    "include": false,
+    "title": "Mass Rapid Transit System for Mysuru",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|857": {
+    "include": false,
+    "title": "Beneficiaries under PMAY‑U",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|856": {
+    "include": false,
+    "title": "Basic Amenities to Homeless and EWS",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|838": {
+    "include": false,
+    "title": "Bengaluru Metro Phase-2",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|835": {
+    "include": false,
+    "title": "Urban Infrastructure in Khajuraho",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|834": {
+    "include": false,
+    "title": "Legislation for Quality and Safety of Public Infrastructure",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|827": {
+    "include": false,
+    "title": "Angikaar 2025 Campaign",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|823": {
+    "include": false,
+    "title": "Safety Concerns in Government Quarters at Sarojini Nagar",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|809": {
+    "include": false,
+    "title": "Unauthorised construction in Government Quarters",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|805": {
+    "include": false,
+    "title": "Regularisation of Colonies by DDA",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|804": {
+    "include": false,
+    "title": "Abandoned Properties in Uttar Pradesh",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|801": {
+    "include": false,
+    "title": "Implementation of Climate Action Plans in Visakhapatnam",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|794": {
+    "include": false,
+    "title": "Implementation of DAY-NULM across Telangana",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|787": {
+    "include": false,
+    "title": "Implementation of NCR Regional Plan–2041",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|783": {
+    "include": false,
+    "title": "Implementation of PMAY-U in Tamil Nadu",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|751": {
+    "include": false,
+    "title": "PMAY in Uttar Pradesh",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|749": {
+    "include": false,
+    "title": "Sewage Management under AMRUT 2.0",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|741": {
+    "include": false,
+    "title": "Underground Drainage Project in Kurnool City",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|740": {
+    "include": false,
+    "title": "Urban Development and Housing Initiatives in Maharashtra",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|736": {
+    "include": false,
+    "title": "Status of PM SVANidhi Scheme in Maharashtra",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|735": {
+    "include": false,
+    "title": "Expansion of Delhi Metro Phase-IV",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|730": {
+    "include": false,
+    "title": "Houses under PMAY-U and PMAY-U 2.0",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|713": {
+    "include": false,
+    "title": "PM e-Bus Sewa Scheme in Uttar Pradesh",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|709": {
+    "include": false,
+    "title": "Cleanliness in Smart Cities",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|702": {
+    "include": false,
+    "title": "Implementation of Construction and Demolition Waste Management Rules, 2025",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|700": {
+    "include": false,
+    "title": "Progress of Affordable Rental Housing Scheme under PMAY-U 2.0",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Urban|9|U|696": {
+    "include": false,
+    "title": "Review of Urban Development Schemes and Programmes",
+    "ministry": "Urban",
+    "source": "keyword+claude-haiku-4-5"
   }
 }
