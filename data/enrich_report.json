@@ -1,25 +1,9 @@
 {
-  "new_records_applied": 11,
+  "new_records_applied": 0,
   "unmatched_new_askers": [],
   "unresolved_askers_outstanding": [
     "M. Thambidurai"
   ],
   "healed_this_run": [],
-  "left_never_asked_list": [
-    {
-      "official": "Devesh Shakya",
-      "dataset_name": "Devesh Shakya",
-      "state": "Uttar Pradesh"
-    },
-    {
-      "official": "D M Kathir Anand",
-      "dataset_name": "D M Kathir Anand",
-      "state": "Tamil Nadu"
-    },
-    {
-      "official": "Sougata Ray",
-      "dataset_name": "Sougata Ray",
-      "state": "West Bengal"
-    }
-  ]
+  "left_never_asked_list": []
 }
