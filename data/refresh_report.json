@@ -8,17 +8,17 @@
     "LS/Health": 0,
     "RS/Heavy": 0,
     "LS/Heavy": 12,
-    "RS/Urban": 30,
+    "RS/Urban": 57,
     "LS/Urban": 32,
     "RS/Home": 15,
     "LS/Home": 12
   },
-  "new_candidates": 0,
+  "new_candidates": 27,
   "rollover_alert": null,
   "failing_streaks": {},
   "session_totals": {
-    "ls_total": 1000,
-    "rs_total": 700
+    "ls_total": 1250,
+    "rs_total": 875
   },
   "keyword_included": 0
 }
