@@ -137,6 +137,13 @@
       "deferred_excludes": 0,
       "source": "keyword+claude-haiku-4-5",
       "notes": "llm-reviewed 27/27 | overrides: 0 | spend this month: $0.05"
+    },
+    {
+      "candidates": 90,
+      "added": 2,
+      "deferred_excludes": 0,
+      "source": "keyword+claude-haiku-4-5",
+      "notes": "llm-reviewed 90/90 | overrides: 0 | spend this month: $0.06"
     }
   ],
   "overrides": [

@@ -10714,5 +10714,545 @@
     "title": "Misuse of RERA  for repeated project extensions and delay in deliveries",
     "ministry": "Urban",
     "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|S|76": {
+    "include": false,
+    "title": "Universal Immunization Programme",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|S|80": {
+    "include": false,
+    "title": "Setting up of AIIMS in Rayalaseema",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|S|81": {
+    "include": false,
+    "title": "Front-of-Pack warning labels on packaged food",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|S|83": {
+    "include": false,
+    "title": "Declining of TFR below replacement level",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|S|84": {
+    "include": false,
+    "title": "Prevalence  of Sickle Cell  Anaemia in Maharashtra",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|882": {
+    "include": false,
+    "title": "Places of worship under BHOG",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|885": {
+    "include": false,
+    "title": "Regulatory framework for medical device safety",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|886": {
+    "include": false,
+    "title": "Inappropriate TB prescriptions outside NTEP",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|887": {
+    "include": true,
+    "title": "Availability and requirement of ambulances in Bihar under the NHM",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|888": {
+    "include": true,
+    "title": "GPS tracking of ambulances under the NHM",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|889": {
+    "include": false,
+    "title": "Expansion of medical education and primary healthcare services in Uttar Pradesh",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|890": {
+    "include": false,
+    "title": "Maternal  and child healthcare services  in tribal  areas",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|891": {
+    "include": false,
+    "title": "Government medical colleges, district hospitals, community health centres and primary health centres in Jharkhand and Gujarat",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|892": {
+    "include": false,
+    "title": "Expansion  and strengthening of medical  education and healthcare infrastructure",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|893": {
+    "include": false,
+    "title": "Criteria for withdrawal of permission from medical colleges",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|894": {
+    "include": false,
+    "title": "Maternal health in Assam’s tea gardens",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|895": {
+    "include": false,
+    "title": "Vacant posts of medical faculty at AIIMS Nagpur",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|897": {
+    "include": false,
+    "title": "District-level data on anaemia prevalence",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|898": {
+    "include": false,
+    "title": "Schemes  for protection of women's health",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|899": {
+    "include": false,
+    "title": "Strengthening healthcare infrastructure and public heath services in J&K.",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|900": {
+    "include": false,
+    "title": "Implementation and  performance  of Tele-Manas services",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|901": {
+    "include": false,
+    "title": "Health impact of air pollution",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|902": {
+    "include": false,
+    "title": "Restriction of  marketing of foods  high in fat, sugar and salt to children",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|903": {
+    "include": false,
+    "title": "Declaration of cancer as a notifiable disease",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|904": {
+    "include": false,
+    "title": "Action on medicines failing critical quality tests and spurious diagnostic centres",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|905": {
+    "include": false,
+    "title": "OBC medical seats under  State-Surrendered AlQ",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|906": {
+    "include": false,
+    "title": "Compliance of West Bengal State allied and healthcare council",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|908": {
+    "include": false,
+    "title": "Expenditure under NHM",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|909": {
+    "include": false,
+    "title": "Pre-natal sex determination",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|910": {
+    "include": false,
+    "title": "Regulating cosmetic and hair transplant clinics",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|911": {
+    "include": false,
+    "title": "CCTV surveillance at medical stores",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|912": {
+    "include": false,
+    "title": "National review of AB-PMJAY and ABDM",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|913": {
+    "include": false,
+    "title": "Standards of various food products and drinking water",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|914": {
+    "include": false,
+    "title": "District-level cancer screening and timely referral",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|915": {
+    "include": false,
+    "title": "Share of health expenditure",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|916": {
+    "include": false,
+    "title": "Doctor vacancies and tertiary healthcare load in AIIMS Patna",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|917": {
+    "include": false,
+    "title": "Strengthening and augmentation of free dialysis infrastructure in Karnataka",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|918": {
+    "include": false,
+    "title": "Promotion of organ donation and organ transplantation",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|919": {
+    "include": false,
+    "title": "NEET-PG examination",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|920": {
+    "include": false,
+    "title": "Death caused by contaminated cough syrup in Madhya Pradesh",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|921": {
+    "include": false,
+    "title": "Strengthening of public healthcare infrastructure and medical facilities in J&K",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|922": {
+    "include": false,
+    "title": "Evaluation and quality control of allied and healthcare educational institutions under the NCAHP",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|923": {
+    "include": false,
+    "title": "Blood lead levels exceeding beyond average limit",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|924": {
+    "include": false,
+    "title": "HPV vaccination campaign",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|925": {
+    "include": false,
+    "title": "Health outcome evaluation under Har Ghar Jal",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|926": {
+    "include": false,
+    "title": "Implementation and coverage of Ayushman Vay Vandana scheme",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|927": {
+    "include": false,
+    "title": "Ayushman Bharat Digital Mission",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|928": {
+    "include": false,
+    "title": "Accessibility of blood services in the country",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|929": {
+    "include": false,
+    "title": "Status of PM-ABHIM in the country",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|930": {
+    "include": false,
+    "title": "Lung health of children in Delhi",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|932": {
+    "include": false,
+    "title": "Central assistance to Uttar Pradesh under NHM",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|933": {
+    "include": false,
+    "title": "Grievance redressal and protection of beneficiaries under AB-PMJAY",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|935": {
+    "include": false,
+    "title": "Leprosy cases running above projection",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|936": {
+    "include": false,
+    "title": "Drug-resistant infections",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|937": {
+    "include": false,
+    "title": "AIIMS Bibinagar and medical education in Telangana",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|938": {
+    "include": false,
+    "title": "Progress under PM-ABHIM in Karnataka",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|939": {
+    "include": false,
+    "title": "Implementation of SSBSK",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "RS||Health|272|U|940": {
+    "include": false,
+    "title": "Mechanism for surveillance of food products",
+    "ministry": "Health",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1369": {
+    "include": false,
+    "title": "PLI Scheme for Automobile Components",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1359": {
+    "include": false,
+    "title": "Automotive Testing Infrastructure",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1348": {
+    "include": false,
+    "title": "Expansion of Electric Vehicle Charging Stations",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1334": {
+    "include": false,
+    "title": "Progress of PM E-DRIVE",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1326": {
+    "include": false,
+    "title": "Expansion of Automobile Manufacturing Facilities in Haryana",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1302": {
+    "include": false,
+    "title": "Performance of BHEL",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1298": {
+    "include": false,
+    "title": "PLI Scheme for Automobile and Auto Component and PM E-DRIVE Scheme",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1287": {
+    "include": false,
+    "title": "Heavy Industries under 'Make in India'",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1279": {
+    "include": false,
+    "title": "Projects under Phase II of Scheme for Enhancement of Competitiveness",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1277": {
+    "include": false,
+    "title": "Expansion and Modernisation of Electric Vehicle Charging Infrastructure",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1276": {
+    "include": false,
+    "title": "PM E-DRIVE in Uttar Pradesh, Bihar and Madhya Pradesh",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1262": {
+    "include": false,
+    "title": "PLI for National Programme on ACC Battery Storage",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1246": {
+    "include": false,
+    "title": "Progress of PLI Scheme for ACC Battery Manufacturing",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1193": {
+    "include": false,
+    "title": "Development of Heavy Industries in Bihar",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1175": {
+    "include": false,
+    "title": "Scheme for Enhancement of Competitiveness in the Indian Capital Goods Sector",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1173": {
+    "include": false,
+    "title": "Manufacturing of Sintered Rare Earth Permanent Magnets",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Heavy|9|U|1172": {
+    "include": false,
+    "title": "ACC Battery Manufacturing in Tamil Nadu",
+    "ministry": "Heavy",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|S|113": {
+    "include": false,
+    "title": "Registered Narcotic Cases",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|S|103": {
+    "include": false,
+    "title": "Disaster Management Capacity",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|1350": {
+    "include": false,
+    "title": "Inclusion of Languages in the Eighth Schedule",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|1333": {
+    "include": false,
+    "title": "Urban Flood Risk Management Programme",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|1332": {
+    "include": false,
+    "title": "Modernisation of Police Forces Scheme",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|1328": {
+    "include": false,
+    "title": "Assistance for Natural Disasters",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|1240": {
+    "include": false,
+    "title": "Disaster Management Cells",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|1225": {
+    "include": false,
+    "title": "Civil Defence Master Trainers",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|1201": {
+    "include": false,
+    "title": "Assistance for Cyclones",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|1177": {
+    "include": false,
+    "title": "Seizure of Narcotics",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|1174": {
+    "include": false,
+    "title": "Illegal Manufacturing of Mephedrone",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|1165": {
+    "include": false,
+    "title": "Strengthening Home Guards",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|1162": {
+    "include": false,
+    "title": "Fencing in Meghalaya Border",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|1159": {
+    "include": false,
+    "title": "Vibrant Village Programme-II",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
+  },
+  "LS|18|Home|9|U|1151": {
+    "include": false,
+    "title": "Status of Census",
+    "ministry": "Home",
+    "source": "keyword+claude-haiku-4-5"
   }
 }
