@@ -13,12 +13,12 @@
     "RS/Home": 15,
     "LS/Home": 27
   },
-  "new_candidates": 90,
+  "new_candidates": 0,
   "rollover_alert": null,
   "failing_streaks": {},
   "session_totals": {
-    "ls_total": 1500,
+    "ls_total": 1750,
     "rs_total": 1050
   },
-  "keyword_included": 2
+  "keyword_included": 0
 }
