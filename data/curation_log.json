@@ -144,6 +144,13 @@
       "deferred_excludes": 0,
       "source": "keyword+claude-haiku-4-5",
       "notes": "llm-reviewed 90/90 | overrides: 0 | spend this month: $0.06"
+    },
+    {
+      "candidates": 47,
+      "added": 6,
+      "deferred_excludes": 0,
+      "source": "keyword+claude-haiku-4-5",
+      "notes": "llm-reviewed 47/47 | overrides: 1 | spend this month: $0.07"
     }
   ],
   "overrides": [
@@ -265,6 +272,13 @@
       "keyword": false,
       "llm": true,
       "reason": "MLFF ambulance system on highways; crash victim care"
+    },
+    {
+      "title": "Assessment of availability and conditions of zebra crossings",
+      "ministry": "MoRTH",
+      "keyword": false,
+      "llm": true,
+      "reason": "Zebra crossings are pedestrian/road safety infrastructure"
     }
   ]
 }
