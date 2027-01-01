@@ -1,34 +1,9 @@
 {
-  "new_records_applied": 6,
+  "new_records_applied": 0,
   "unmatched_new_askers": [],
   "unresolved_askers_outstanding": [
     "M. Thambidurai"
   ],
   "healed_this_run": [],
-  "left_never_asked_list": [
-    {
-      "official": "Sadanand Mhalu Shet Tanavade",
-      "dataset_name": "Sadanand Mhalu Shet Tanavade",
-      "state": "Goa",
-      "house": "RS"
-    },
-    {
-      "official": "Vivek K. Tankha",
-      "dataset_name": "Vivek K. Tankha",
-      "state": "Madhya Pradesh",
-      "house": "RS"
-    },
-    {
-      "official": "Tejveer Singh",
-      "dataset_name": "Tejveer Singh",
-      "state": "Uttar Pradesh",
-      "house": "RS"
-    },
-    {
-      "official": "Subhasish Khuntia",
-      "dataset_name": "Subhasish Khuntia",
-      "state": "Odisha",
-      "house": "RS"
-    }
-  ]
+  "left_never_asked_list": []
 }
